@@ -40,7 +40,7 @@ Evaluator / Browser / curl
 +------------------------------------------------------------------------+
 ```
 
-- VM: `instance-20261210-0027`, public IP 129.158.210.57, 956 MiB RAM, 45 GB disk, 2 GB swap
+- VM: `instance-20261210-0027`, public <VM_PUBLIC_IP>, 956 MiB RAM, 45 GB disk, 2 GB swap
 - Image: `hello-sre:v1`, built from `python:3.12-slim`
 - App: Flask 3.0.3 with Gunicorn 22.0.0, 1 worker, running as non-root user `appuser`
 - No database. No other services.
