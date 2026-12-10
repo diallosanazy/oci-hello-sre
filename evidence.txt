@@ -1,0 +1,16 @@
+=== KILL TEST ===
+Before kill:
+RestartCount=0
+Killed at: 14:10:14.158640786
+Healthy at: 14:10:16.926449487
+RestartCount=1
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS        PORTS                                         NAMES
+f715756c903d   hello-sre:v1   "gunicorn --bind 0.0…"   26 minutes ago   Up 1 second   0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp   hello-sre
+=== REBOOT TEST ===
+Reboot started: 14:11:49
+Back up at: 14:15:05
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS         PORTS                                         NAMES
+f715756c903d   hello-sre:v1   "gunicorn --bind 0.0…"   31 minutes ago   Up 2 minutes   0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp   hello-sre
+{"status":"ok"}
+
+HTTP 200
