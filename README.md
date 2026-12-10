@@ -122,8 +122,8 @@ sudo netfilter-persistent save
 ```bash
 curl -i http://localhost:8080/
 curl -i http://localhost:8080/health
-curl -i http://129.158.210.57:8080/
-curl -i http://129.158.210.57:8080/health
+curl -i http://<VM_PUBLIC_IP>:8080/
+curl -i http://<VM_PUBLIC_IP>:8080/health
 docker ps
 docker logs hello-sre
 ```
